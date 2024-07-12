@@ -35,7 +35,7 @@
     - [browser-bench](https://github.com/dotnet/runtime/tree/main/src/mono/sample/wasm/browser-bench)
  - running on the array of OdroidN2+ SBCs (6 cores arm64, 4GB RAM)
  - runs cca 10 - 20 times a day
- - driven by custom [scheduler](https://github.com/radekdoulik/bench-results/tree/main/Controller)
+ - driven by the custom [scheduler](https://github.com/radekdoulik/bench-results/tree/main/Controller)
  - measurements [data](https://github.com/radekdoulik/WasmPerformanceMeasurements) stored on the github
 
 # Micro benchmarks by the perf team
