@@ -4,9 +4,18 @@
  - owned by Artak's team and Sebastien Ros
  - it's running twice a day
  - it will run 10 attempts and report best result
- - it is measuring default publishing, without workload, without AOT, default trimming
- - cache is disabled with <BlazorCacheBootResources>false</BlazorCacheBootResources>
- - the JS is probably cached. `.wasm` is probably cached. V8 JITed code is probably cached.
+ - build flags
+     - it is measuring default publishing
+     - without workload
+     - without AOT
+     - default trimming - _which is what ?_
+ - server
+     - it's hosted on the same machine 
+     - _as hosted blazor server?_
+ - hot/cold
+     - cache is disabled with `<BlazorCacheBootResources>false</BlazorCacheBootResources>`
+     - the JS is probably cached
+     - V8 JITed code is probably cached
  - chrome browser is updated roughly on monthly basis
     - _how could I check the browser version for historical data point ?_
     - _is it running headless ?_
@@ -16,13 +25,13 @@
     - _how could I check the HW used for a historical data point ?_
  - each data point is linked to specific git hash of the aspnetcore repo
     - _how could backtrack to SDK, workload and runtime versions for a historical data point ?_
- - code is at
+ - benchmark code is at
     - [aspnetcore](https://github.com/dotnet/aspnetcore/tree/main/src/Components/benchmarkapps/Wasm.Performance)
     - [blazor-scenarios.yml](https://github.com/aspnet/Benchmarks/blob/main/build/blazor-scenarios.yml)
 
 # Radek's runtime benchmark
  - [Graph](https://radekdoulik.github.io/WasmPerformanceMeasurements/)
- - code directly from the runtime repo
+ - benchmark code is at
     - [browser-bench](https://github.com/dotnet/runtime/tree/main/src/mono/sample/wasm/browser-bench)
  - running on Radek's raspberyPI under his the desk
 
