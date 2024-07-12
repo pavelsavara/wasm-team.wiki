@@ -29,6 +29,25 @@
     - [aspnetcore](https://github.com/dotnet/aspnetcore/tree/main/src/Components/benchmarkapps/Wasm.Performance)
     - [blazor-scenarios.yml](https://github.com/aspnet/Benchmarks/blob/main/build/blazor-scenarios.yml)
 
+# Micro benchmarks by the perf team
+ - _link to summary dashboard or graphs ?_
+ - owned Sebastien's team
+ - _it's running ??? times day_
+ - _sample size, avg and outliers method ?_
+ - _build flags ?_
+ - _V8 is updated when ?_
+    - _how could I check the browser version for historical data point ?_
+    - _is it running headless ?_
+ - _OS is updated when ?_
+    - _what version and what's the update schedule ?_
+    - _how could I check the OS version for a historical data point ?_
+    - _how could I check the HW used for a historical data point ?_
+ - _what environment info is connected to historid hata point ?_
+    - _how could I backtrack to SDK, workload and runtime versions for a historical data point ?_
+ - benchmark code is at
+    - [scenarios/blazor](https://github.com/dotnet/performance/tree/main/src/scenarios/blazor)
+    - [MicroBenchmarks.Wasm.targets](https://github.com/dotnet/performance/blob/main/src/benchmarks/micro/MicroBenchmarks.Wasm.targets)
+
 # Radek's runtime benchmark
  - [performance tool](https://radekdoulik.github.io/WasmPerformanceMeasurements/) with [sources](https://github.com/radekdoulik/WasmPerformanceMeasurements/tree/main/PerformanceTool)
  - benchmark code is at
@@ -42,8 +61,6 @@
  - the startup measurements use wasm and blazor templates + small patch on top, regenerated for every job (commit)
    - they are built with WBT (Wasm.Build.Tests) for given runtime commit
  - the bench and templates are served with [simple http server](https://github.com/dotnet/runtime/tree/main/src/mono/sample/wasm/simple-server)
-
-# Micro benchmarks by the perf team
 
 # Performance duty how to
 
