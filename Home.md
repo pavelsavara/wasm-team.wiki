@@ -1,1 +1,1 @@
-https://github.com/pavelsavara/wasm-team/wiki/WASM-build-duty-rotation
+[WASM build duty](https://github.com/pavelsavara/wasm-team/wiki/WASM-build-duty-rotation)
