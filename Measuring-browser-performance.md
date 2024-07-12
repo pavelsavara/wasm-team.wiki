@@ -34,6 +34,7 @@
  - benchmark code is at
     - [browser-bench](https://github.com/dotnet/runtime/tree/main/src/mono/sample/wasm/browser-bench)
  - running on the array of OdroidN2+ SBCs (6 cores arm64, 4GB RAM)
+ - we measure default flavors (interp and AOT) on Chrome and Firefox. also few additional flavors changing on demand (hybrid globalization, MT, legacy)
  - runs cca 10 - 20 times a day, build the runtime, WBT, templates and run the benchmark, [job script](https://github.com/radekdoulik/bench-results/blob/main/scripts/bench-current.sh)
  - driven by the custom [scheduler](https://github.com/radekdoulik/bench-results/tree/main/Controller)
  - measurements [data](https://github.com/radekdoulik/WasmPerformanceMeasurements) stored on the github
