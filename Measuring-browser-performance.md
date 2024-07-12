@@ -37,9 +37,10 @@
  - runs cca 10 - 20 times a day, build the runtime, WBT, templates and run the benchmark, [job script](https://github.com/radekdoulik/bench-results/blob/main/scripts/bench-current.sh)
  - driven by the custom [scheduler](https://github.com/radekdoulik/bench-results/tree/main/Controller)
  - measurements [data](https://github.com/radekdoulik/WasmPerformanceMeasurements) stored on the github
- - 
+   - the environment is recorded per commit, [example](https://github.com/radekdoulik/WasmPerformanceMeasurements/tree/main/measurements/000524990156daa48a4f2489d3e98847e8cc6d61)
  - the startup measurements use wasm and blazor templates + small patch on top, regenerated for every job (commit)
    - they are built with WBT (Wasm.Build.Tests) for given runtime commit
+ - the bench and templates are served with [simple http server](https://github.com/dotnet/runtime/tree/main/src/mono/sample/wasm/simple-server)
 
 # Micro benchmarks by the perf team
 
