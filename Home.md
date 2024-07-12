@@ -1,1 +1,1 @@
-Welcome to the wasm-team wiki!
+https://github.com/pavelsavara/wasm-team/wiki/WASM-build-duty-rotation
