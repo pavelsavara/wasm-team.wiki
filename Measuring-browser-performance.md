@@ -30,13 +30,13 @@
     - [blazor-scenarios.yml](https://github.com/aspnet/Benchmarks/blob/main/build/blazor-scenarios.yml)
 
 # Radek's runtime benchmark
- - [visualization](https://radekdoulik.github.io/WasmPerformanceMeasurements/)
+ - [visualization tool](https://radekdoulik.github.io/WasmPerformanceMeasurements/) with [sources](https://github.com/radekdoulik/WasmPerformanceMeasurements/tree/main/PerformanceTool)
  - benchmark code is at
     - [browser-bench](https://github.com/dotnet/runtime/tree/main/src/mono/sample/wasm/browser-bench)
  - running on the array of OdroidN2+ SBCs (6 cores arm64, 4GB RAM)
  - runs cca 10 - 20 times a day
  - driven by custom [scheduler](https://github.com/radekdoulik/bench-results/tree/main/Controller)
- - measurements stored in the github https://github.com/radekdoulik/WasmPerformanceMeasurements
+ - measurements [data](https://github.com/radekdoulik/WasmPerformanceMeasurements) stored on the github
 
 # Micro benchmarks by the perf team
 
