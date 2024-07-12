@@ -24,8 +24,11 @@
 
 ### Check for wasm failures which don't have issue yet
 
-- Kusto queries to execute: @mkhamoyan please fill in this part
+- Kusto queries to execute
     - how to get access: TODO how to join the right group
+    - Navigate to https://dataexplorer.azure.com/clusters/engsrvprod/databases/engineeringdata
+    - Example query to search for failures: https://gist.github.com/mkhamoyan/59ac16ff8f6191b7a7950fe4f4a9da36
+      
 - create new "Known issue" https://helix.dot.net/BuildAnalysis/CreateKnownIssues
     - set the filter to be as specific as possible, to not capture problems with different causes or on different targets
     - immediately triage it as described above
