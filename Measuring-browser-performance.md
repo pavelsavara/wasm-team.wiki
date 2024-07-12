@@ -27,3 +27,6 @@
  - running on Radek's raspberyPI under his the desk
 
 # Micro benchmarks by the perf team
+
+# Performance duty how to
+ - @radekdoulik please fill in the details
