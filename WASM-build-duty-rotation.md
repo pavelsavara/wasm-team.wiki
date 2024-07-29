@@ -11,8 +11,8 @@
 - if something is at 0 hits for more than a week, remove `blocking-clean-ci`
 - if something is above 5 hits per day 
     - add `blocking-clean-ci`
-    - add it to [Current drama](Current-drama) below
     - investigate yourself briefly
+    - **make sure assigned team member is on it (disable test, fix issue)**
 - If it's timeout or deadlock, it may be not clear which specific test is causing it
    - create PR and add `<XunitShowProgress>true</XunitShowProgress>` so that we learn which test method is the cause
    - merge it if necessary
@@ -40,8 +40,4 @@
 [All wasm issues](https://github.com/dotnet/runtime/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+label%3Aarch-wasm)
 [All wasm PRs](https://github.com/dotnet/runtime/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen+label%3Aarch-wasm)
 
-# Current drama - owner @maraf 😈
-- https://github.com/dotnet/runtime/issues/96546 happening in ST
-- https://github.com/dotnet/runtime/issues/103524 improved by https://github.com/dotnet/runtime/pull/104539/files and https://github.com/dotnet/runtime/pull/104615/files. It probably needs bit more. Still drama
-- https://github.com/dotnet/runtime/issues/103520 it's not clear what we need to do. Shall we `"BuildRetry": true`
 
