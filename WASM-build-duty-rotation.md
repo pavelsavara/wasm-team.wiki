@@ -41,8 +41,7 @@
 [All wasm PRs](https://github.com/dotnet/runtime/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen+label%3Aarch-wasm)
 
 # Current drama - owner @maraf 😈
-- https://github.com/dotnet/runtime/issues/102040 being tested in https://github.com/dotnet/runtime/pull/104734
-- https://github.com/dotnet/runtime/issues/104737 fixed by https://github.com/dotnet/runtime/pull/104751
-- https://github.com/dotnet/runtime/issues/103524 improved by https://github.com/dotnet/runtime/pull/104539/files and https://github.com/dotnet/runtime/pull/104615/files. It probably needs bit more.
+- https://github.com/dotnet/runtime/issues/96546 happening in ST
+- https://github.com/dotnet/runtime/issues/103524 improved by https://github.com/dotnet/runtime/pull/104539/files and https://github.com/dotnet/runtime/pull/104615/files. It probably needs bit more. Still drama
 - https://github.com/dotnet/runtime/issues/103520 it's not clear what we need to do. Shall we `"BuildRetry": true`
-- https://github.com/dotnet/runtime/issues/102749 improved by https://github.com/dotnet/runtime/pull/104615 which will change the the message. Hope I updated the filter just right.
+
