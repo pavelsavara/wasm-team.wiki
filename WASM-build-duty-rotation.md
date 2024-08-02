@@ -26,6 +26,7 @@
 
 - Kusto queries to execute
     - how to get access: TODO how to join the right group
+    - connect to Azure VPN using Azure VPN Client app. If you don't have it, download from: https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-entra-vpn-client-windows#download and connect to MSTF-AzVPN-Manual.
     - Navigate to https://dataexplorer.azure.com/clusters/engsrvprod/databases/engineeringdata
     - Example query to search for failures: https://gist.github.com/mkhamoyan/59ac16ff8f6191b7a7950fe4f4a9da36
       
