@@ -30,6 +30,8 @@
     - [blazor-scenarios.yml](https://github.com/aspnet/Benchmarks/blob/main/build/blazor-scenarios.yml)
 
 # Micro benchmarks by the perf team
+ - dotnet/performance repository
+ - https://github.com/mkhamoyan/performance/blob/main/docs/benchmarking-workflow-dotnet-runtime.md#dotnet-runtime-testing-for-wasm
  - _link to summary dashboard or graphs ?_
  - owned Sebastien's team
  - _it's running ??? times day_
