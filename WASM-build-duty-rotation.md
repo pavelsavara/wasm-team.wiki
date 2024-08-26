@@ -38,7 +38,7 @@
 - more details here https://github.com/dotnet/arcade/blob/main/Documentation/Projects/Build%20Analysis/KnownIssues.md
 
 ## Other links
-[All wasm issues](https://github.com/dotnet/runtime/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+label%3Aarch-wasm)
-[All wasm PRs](https://github.com/dotnet/runtime/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aopen+label%3Aarch-wasm)
+[All wasm issues](https://github.com/dotnet/runtime/issues?q=is:issue%20is:open%20-label:os-android,os-maccatalyst,os-ios,os-tizen,os-tvos,arch-loongarch64,arch-riscv,arch-s390x%20label:os-wasi,os-browser,arch-wasm,area-system.runtime.interopservices.javascript,area-build-mono,area-workloads)
+[All wasm PRs](https://github.com/dotnet/runtime/pulls?q=is%3Apr+is%3Aopen+-label%3Aos-android%2Cos-maccatalyst%2Cos-ios%2Cos-tizen%2Cos-tvos%2Carch-loongarch64%2Carch-riscv%2Carch-s390x+label%3Aos-wasi%2Cos-browser%2Carch-wasm%2Carea-system.runtime.interopservices.javascript%2Carea-build-mono%2Carea-workloads+)
 
 
