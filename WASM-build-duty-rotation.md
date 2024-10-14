@@ -8,6 +8,7 @@
 ### Check Known Build Errors
 
 - [Known Build Errors](https://github.com/dotnet/runtime/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+label%3Aarch-wasm+label%3A%22Known+Build+Error%22)
+- [Helix Known Issues](https://helix.dot.net/BuildAnalysis/KnownIssues)
 - if something is at 0 hits for more than a week, remove `blocking-clean-ci`
 - if something is above 5 hits per day 
     - add `blocking-clean-ci`
