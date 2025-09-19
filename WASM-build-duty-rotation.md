@@ -5,6 +5,10 @@
 - Try to guess which release it belongs to. If you don't know assign current.
 - Assign them to specific team member. If you don't know, assign @lewing
 
+### Pref
+
+- [perf-autofiling-issues](https://github.com/dotnet/perf-autofiling-issues/issues?q=is%3Aissue%20state%3Aopen%20label%3Aarch-wasm%20sort%3Aupdated-desc)
+
 ### Check Known Build Errors
 
 - [Known Build Errors](https://github.com/dotnet/runtime/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+label%3Aarch-wasm+label%3A%22Known+Build+Error%22)
