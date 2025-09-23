@@ -5,7 +5,7 @@
 - Try to guess which release it belongs to. If you don't know assign current.
 - Assign them to specific team member. If you don't know, assign @lewing
 
-### Pref
+### Performance
 
 - [perf-autofiling-issues](https://github.com/dotnet/perf-autofiling-issues/issues?q=is%3Aissue%20state%3Aopen%20label%3Aarch-wasm%20sort%3Aupdated-desc)
 
