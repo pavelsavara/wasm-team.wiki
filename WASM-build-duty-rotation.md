@@ -2,6 +2,7 @@
 
 ### Check new issues that need triage
 - [untriaged wasm issues](https://github.com/dotnet/runtime/issues?q=is%3Aopen+is%3Aissue+sort%3Aupdated-desc+label%3Aarch-wasm+label%3Auntriaged)
+- [untriaged browser issues](https://github.com/dotnet/runtime/issues?q=is%3Aopen%20is%3Aissue%20sort%3Aupdated-desc%20label%3Auntriaged%20label%3Aos-browser)
 - Try to guess which release it belongs to. If you don't know assign current.
 - Assign them to specific team member. If you don't know, assign @lewing
 
