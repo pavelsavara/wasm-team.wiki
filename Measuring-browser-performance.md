@@ -1,3 +1,9 @@
+# Pavel's macro benchmarks
+
+- [Graphs](https://blazor-playground.github.io/macro-benchmarks/)
+- [code](https://github.com/Blazor-Playground/macro-benchmarks)
+- Pipeline(https://github.com/Blazor-Playground/macro-benchmarks/actions/workflows/benchmark.yml)
+
 # Blazor's team perf benchmark
 
  - [Power BI graph](https://msit.powerbi.com/groups/me/reports/10265790-7e2e-41d3-9388-86ab72be3fe9/ReportSection5ddef44dec0ed1074279?ctid=72f988bf-86f1-41af-91ab-2d7cd011db47&experience=power-bi&bookmarkGuid=ae101978-3449-44ff-a9d1-292adfcc1f35)
