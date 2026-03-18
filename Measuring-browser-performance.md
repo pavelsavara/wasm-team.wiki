@@ -38,6 +38,7 @@
 # Micro benchmarks by the perf team
  - dotnet/performance repository
  - https://github.com/mkhamoyan/performance/blob/main/docs/benchmarking-workflow-dotnet-runtime.md#dotnet-runtime-testing-for-wasm
+ - https://dev.azure.com/dnceng/internal/_git/dotnet-performance-infra
  - _link to summary dashboard or graphs ?_
  - [TestHistoryIndexIndex](https://pvscmdupload.z22.web.core.windows.net/reports/allTestHistory/TestHistoryIndexIndex.html)
  - owned Sebastien's team
